@@ -1,0 +1,8 @@
+.imageContainer {
+    border-radius: 0px 0px 30px 30px;
+    margin: -10px -10px 0px -8px;
+}
+
+.image {
+    outline: none;
+}
