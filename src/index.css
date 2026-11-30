@@ -14,7 +14,7 @@
 
     /* Font Weight */
     --weight-small: 400;
-    --weight-large: 700
+    --weight-large: 700;
 
 	p {
 		font-size: 16px;
