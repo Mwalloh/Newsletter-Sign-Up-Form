@@ -1,0 +1,35 @@
+.formContainer {
+    padding: 10px 0px;
+}
+
+.formLabel {
+    font-size: 0.5rem;
+    font-weight: var(--weight-large);
+}
+
+.inputField {
+    outline: none;
+    margin-top: 8px;
+    padding: 20px;
+    width: 100%;
+    border: 1px solid var(--grey);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.submitBtn {
+    outline: none;
+    margin-top: 25px;
+    width: 100%;
+    background-color: var(--blue-800);
+    color: var(--white);
+    padding: 20px;
+    border: 1px solid var(--blue-700);
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: var(--weight-large);
+
+    &:hover {
+        cursor: pointer;
+    }
+}

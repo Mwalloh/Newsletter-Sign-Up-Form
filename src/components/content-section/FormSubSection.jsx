@@ -1,10 +1,25 @@
+import styles from "./FormSubSection.module.css";
+
 export default function FormSection() {
 	return (
-        <form>
-            <label htmlFor="email">Email address</label>
-            <input type="email" name="email" id="email" placeholder="email@company.com"/>
+		<form className={styles.formContainer}>
+			<label htmlFor="email" className={styles.formLabel}>
+				Email address
+			</label>
+			<br />
+			<input
+				type="email"
+				name="email"
+				id="email"
+				placeholder="email@company.com"
+				className={styles.inputField}
+				autoComplete="off"
+				required
+			/>
 
-            <button type="submit">Subscribe to monthly newsletter</button>
-        </form>
-    )
+			<button type="submit" className={styles.submitBtn}>
+				Subscribe to monthly newsletter
+			</button>
+		</form>
+	);
 }
