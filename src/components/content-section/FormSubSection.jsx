@@ -15,6 +15,7 @@ export default function FormSection() {
 				className={styles.inputField}
 				autoComplete="off"
 				required
+				autoFocus
 			/>
 
 			<button type="submit" className={styles.submitBtn}>

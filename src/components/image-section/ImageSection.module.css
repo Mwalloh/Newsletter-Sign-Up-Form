@@ -1,9 +1,35 @@
-.imageContainer {
-    border-radius: 0px 0px 30px 30px;
-    margin: -10px -10px 0px -8px;
+.imgContainer {
+	height: auto;
+	overflow: hidden;
 }
 
-.image {
-    outline: none;
-    width: 100%;
+.mobileImg {
+    padding: 0;
+	display: block;
+	overflow: hidden;
+	width: 100%;
+	height: auto;
+}
+
+/* TABLET */
+.tabletImg {
+	padding: 0;
+	overflow: hidden;
+	width: 100%;
+	height: auto;
+}
+
+
+.desktopImg {
+	padding: 0;
+	overflow: hidden;
+	height: inherit;
+}
+
+.fallbackImg {
+	display: inline-block;
+    padding: 0;
+	display: block;
+	overflow: hidden;
+	width: 100%;
 }

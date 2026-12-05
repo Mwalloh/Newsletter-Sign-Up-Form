@@ -3,21 +3,21 @@
 }
 
 .text {
-    margin-bottom: 30px;
-    font-weight: var(--weight-small);
+	margin-bottom: 30px;
+	font-weight: var(--weight-small);
 }
 
 .listContainer {
 	list-style-position: outside;
 	list-style: none;
 	padding-left: 0px;
-    margin-bottom: 40px;
+	margin-bottom: 40px;
 
 	li {
-        font-weight: var(--weight-small);
+		font-weight: var(--weight-small);
 		position: relative;
 		padding-left: 40px;
-		margin-bottom: 10px;
+		margin-bottom: 15px;
 
 		&::before {
 			content: "";
@@ -29,6 +29,86 @@
 			background-image: url("images/icon-list.svg");
 			background-size: auto;
 			background-repeat: no-repeat;
+		}
+	}
+}
+
+/* LAPTOP */
+@media (min-width: 1200px) and (max-width: 1440px) {
+	.title {
+		font-size: 2.2rem;
+	}
+
+	.text {
+		margin-bottom: 15px;
+		font-weight: var(--weight-small);
+		font-size: 10px;
+	}
+
+	.listContainer {
+		list-style-position: outside;
+		list-style: none;
+		padding-left: 0px;
+		margin-bottom: 10px;
+
+		li {
+			font-weight: var(--weight-small);
+			font-size: 5px;
+			position: relative;
+			padding-left: 30px;
+			margin-bottom: 15px;
+
+			&::before {
+				content: "";
+				position: absolute;
+				left: 0;
+				top: 2px; /* Adjusts vertical alignment */
+				width: 22px; /* Controls icon width */
+				height: 22px; /* Controls icon height */
+				background-image: url("images/icon-list.svg");
+				background-size: auto;
+				background-repeat: no-repeat;
+			}
+		}
+	}
+}
+
+/* DESKTOP */
+@media (min-width: 1440px) {
+	.title {
+		font-size: 3rem;
+	}
+
+	.text {
+		margin-bottom: 25px;
+		font-weight: var(--weight-small);
+		font-size: 1.1rem;
+	}
+
+	.listContainer {
+		list-style-position: outside;
+		list-style: none;
+		padding-left: 0px;
+		margin-bottom: 10px;
+
+		li {
+			font-weight: var(--weight-small);
+			font-size: 1rem;
+			position: relative;
+			padding-left: 30px;
+			margin-bottom: 15px;
+
+			&::before {
+				content: "";
+				position: absolute;
+				left: 0;
+				top: 2px; /* Adjusts vertical alignment */
+				width: 22px; /* Controls icon width */
+				height: 22px; /* Controls icon height */
+				background-image: url("images/icon-list.svg");
+				background-size: auto;
+				background-repeat: no-repeat;
+			}
 		}
 	}
 }
