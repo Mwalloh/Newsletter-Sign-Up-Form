@@ -16,6 +16,7 @@ export default function App() {
 					emailSent={emailSent}
 					setEmailSent={setEmailSent}
 					email={email}
+					setEmail={setEmail}
 				/>
 			) : (
 				<>

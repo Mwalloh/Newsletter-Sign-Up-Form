@@ -1,6 +1,11 @@
 import styles from "./SuccessPage.module.css";
 
-export default function SuccessPage({ email, emailSent, setEmailSent }) {
+export default function SuccessPage({
+	email,
+	setEmail,
+	emailSent,
+	setEmailSent,
+}) {
 	return (
 		<section className={styles.successContainer}>
 			<img
@@ -18,7 +23,10 @@ export default function SuccessPage({ email, emailSent, setEmailSent }) {
 
 			<button
 				className={styles.successBtn}
-				onClick={() => setEmailSent(!emailSent)}
+				onClick={() => {
+					setEmailSent(!emailSent);
+					setEmail("");
+				}}
 			>
 				Dismiss message
 			</button>

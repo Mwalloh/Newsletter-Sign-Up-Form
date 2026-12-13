@@ -1,4 +1,4 @@
-import { useState, useRef } from "react";
+import { useState } from "react";
 import styles from "./FormSubSection.module.css";
 
 export default function FormSection({
@@ -7,13 +7,25 @@ export default function FormSection({
 	emailSent,
 	setEmailSent,
 }) {
-	// Manage the input field state, either it is empty or filled
+	// regex to check if an email is valid
+	const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+	// Manages an error that displays if the form is submitted when empty
 	const [inputState, setInputState] = useState(false);
+	// Manages an error that displays when the user submits an invalid email
+	const [invalidEmail, setInvalidEmail] = useState(false)
 
 	function handleSubmit(e) {
 		e.preventDefault();
 
-		if (!email.includes("@") && email) return;
+		if (!emailRegex.test(String(email).trim()) && email) {
+			setInvalidEmail(!invalidEmail)
+
+			setTimeout(() => {
+				setInvalidEmail(false);
+				setEmail("")
+			}, 5000)
+			return
+		};
 
 		if (!email) {
 			setInputState(!inputState);
@@ -24,7 +36,8 @@ export default function FormSection({
 			return;
 		}
 
-		setEmailSent(!emailSent);
+		return setEmailSent(!emailSent); 
+		
 	}
 
 	return (
@@ -34,7 +47,7 @@ export default function FormSection({
 					Email address
 				</label>
 
-				{!email.includes("@") && email ? (
+				{invalidEmail ? (
 					<span className={styles.errorMessage}>Valid email required</span>
 				) : inputState ? (
 					<span className={styles.errorMessage}>Valid email required</span>
@@ -48,7 +61,7 @@ export default function FormSection({
 				id="email"
 				placeholder="email@company.com"
 				className={
-					!email.includes("@") && email
+					invalidEmail
 						? styles.errorInputField
 						: styles.inputField
 				}
@@ -56,8 +69,8 @@ export default function FormSection({
 				required
 				autoFocus
 				title="Enter your email address"
-				value={email.trim()}
-				onChange={(e) => setEmail(e.target.value)}
+				value={email}
+				onChange={(e) => setEmail(e.target.value.trim())}
 			/>
 
 			<button type="submit" className={styles.submitBtn}>
