@@ -13,7 +13,9 @@ dist-ssr
 *.local
 
 # Custom folders and files
-assets/
+design/
+fonts/
+preview.jpg
 AGENTS.md
 CLAUDE.md
 README-template.md
