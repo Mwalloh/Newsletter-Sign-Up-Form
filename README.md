@@ -41,7 +41,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Newsletter Sign-Up Form With Success Message](https://www.frontendmentor.io/solutions/css-modules-for-local-styles-for-each-component-jBZHhcAYeG)
 - Live Site URL: [Newsletter Sign Up Form](https://mwalloh.github.io/Newsletter-Sign-Up-Form/)
 
 ## My process
@@ -82,7 +82,7 @@ emailSent ? (
 
 ### Continued development
 
-I would want to use _Tailwind CSS_ for styling my components in any future projects. At the moment I am using _CSS Modules_ since I haven't yet learnt how to integrate and utilise _Tailwind CSS_.
+I would want to use _Tailwind CSS_ for styling my components in any future projects. At the moment I am using _CSS Modules_ since I haven't yet learnt how to integrate and utilize _Tailwind CSS_.
 
 
 ### AI Collaboration

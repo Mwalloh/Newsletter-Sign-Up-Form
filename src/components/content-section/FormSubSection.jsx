@@ -22,7 +22,6 @@ export default function FormSection({
 
 			setTimeout(() => {
 				setInvalidEmail(false);
-				setEmail("")
 			}, 5000)
 			return
 		};
